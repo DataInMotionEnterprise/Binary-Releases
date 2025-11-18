@@ -1,2 +1,1 @@
-# Binary-Releases
-DIME Binary Releases
+https://github.com/DataInMotionEnterprise/DIME-Releases/releases
